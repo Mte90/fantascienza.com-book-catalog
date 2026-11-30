@@ -6215,6 +6215,14 @@
             "italian_publish_year": "2025",
             "isbn": "",
             "link": "https://www.fantascienza.com/30770/l-ombra-della-stella-cometa"
+        },
+        "32187": {
+            "title": "Gli ultimi giorni della grande Italia",
+            "author": "Maurizio Cometto",
+            "original_title": "",
+            "italian_publish_year": "2026",
+            "isbn": "",
+            "link": "https://www.fantascienza.com/32187/gli-ultimi-giorni-della-grande-italia"
         }
     },
     "author_books": {
@@ -7437,7 +7445,8 @@
         ],
         "Maurizio Cometto": [
             22336,
-            30770
+            30770,
+            32187
         ],
         "Maurizio Manzieri": [
             14256
